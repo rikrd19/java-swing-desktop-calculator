@@ -13,8 +13,7 @@ Aplicación de escritorio con **Java Swing** que realiza operaciones aritmética
 
 ## Captura de pantalla
 
-<!-- Sustituye la ruta cuando subas tu imagen a docs/screenshot.png -->
-![Vista de la calculadora](docs/screenshot.png)
+![Vista de la calculadora](docs/screenshot_calculadora.png)
 
 ---
 
@@ -111,7 +110,7 @@ Añade estos topics en la configuración del repositorio para mejorar la visibil
 
 ## Autor
 
-**Ricardo Ávila** — [GitHub](https://github.com/rikrdo19)
+**Ricardo Ávila** — [GitHub](https://github.com/rikrd19)
 
 ---
 
